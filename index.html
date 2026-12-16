@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Toeic cùng CR7</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div>
+        <small>Portugal &nbsp; / &nbsp; Cristiano Ronaldo</small>
+        <h1>Toeic cùng <i>CR7</i></h1>
+        <p>1.115 cụm từ &nbsp;·&nbsp; 76 bài học</p>
+        <svg viewBox="0 0 410 225" aria-hidden="true">
+          <defs>
+            <linearGradient id="kit" x2="1" y2=".35">
+              <stop stop-color="#861127" />
+              <stop offset=".28" stop-color="#e52a3f" />
+              <stop offset=".58" stop-color="#ce102e" />
+              <stop offset="1" stop-color="#730921" />
+            </linearGradient>
+            <pattern
+              id="pin"
+              width="7"
+              height="5"
+              patternUnits="userSpaceOnUse"
+            >
+              <path d="M1 0v5" stroke="#410019" opacity=".13" />
+            </pattern>
+            <path
+              id="shirt"
+              d="M160 23L109 39 64 101 114 129 136 99 131 253H286L279 100 302 129 352 101 307 39 256 23Q208 42 160 23Z"
+            />
+          </defs>
+          <g
+            fill="none"
+            stroke="#ffdeba"
+            stroke-width="1.5"
+            opacity=".4"
+            transform="rotate(-18 210 100)"
+          >
+            <rect x="-35" y="10" width="490" height="210" />
+            <circle cx="210" cy="115" r="65" />
+            <path d="M210 10V220M-35 53H41V177H-35M455 53H379V177H455" />
+          </g>
+          <g transform="rotate(8 208 125)">
+            <use href="#shirt" x="8" y="9" fill="#480015" opacity=".45" />
+            <use href="#shirt" fill="url(#kit)" />
+            <use href="#shirt" fill="url(#pin)" />
+            <path
+              d="M160 23Q208 52 256 23M68 95L118 123M298 123L348 95"
+              stroke="#07483c"
+              stroke-width="12"
+              fill="none"
+            />
+            <path
+              d="M72 89L122 117M294 117L344 89M152 25Q208 62 264 25"
+              stroke="#ffd17f"
+              stroke-width="3"
+              fill="none"
+            />
+            <path
+              d="M110 41L136 99 147 199M306 41L279 100 269 193"
+              fill="none"
+              stroke="#65071e"
+              stroke-width="3"
+              opacity=".5"
+            />
+            <text
+              x="208"
+              y="81"
+              text-anchor="middle"
+              fill="#fff3cd"
+              font-family="Arial"
+              font-weight="900"
+              font-size="23"
+              letter-spacing="2"
+            >
+              RONALDO
+            </text>
+            <path
+              d="M174 96H244V115L207 211H181L219 118H174Z"
+              fill="#ffebbe"
+              stroke="#fffbe8"
+              stroke-width="3"
+            />
+          </g>
+        </svg>
+      </div>
+    </header>
+    <main>
+      <div class="bar">
+        <nav id="tabs"></nav>
+        <div class="meter" id="meter"></div>
+      </div>
+      <div class="tools" id="tools">
+        <input
+          type="search"
+          id="q"
+          placeholder="Tìm từ, nghĩa hoặc cụm đồng nghĩa…"
+          aria-label="Tìm từ"
+        /><select id="src" aria-label="Ảnh">
+          <option value="">Tất cả bài</option></select
+        ><select id="filter" aria-label="Bộ lọc">
+          <option value="">Tất cả mục</option>
+          <option value="fresh">Chưa thuộc</option>
+          <option value="star">Đã lưu ★</option>
+          <option value="bad">Cần ôn</option>
+          <option value="good">Đã thuộc</option>
+          <option value="notes">Có từ ghi chú</option></select
+        ><button id="mix" title="Đảo thứ tự">⇄ Trộn</button>
+      </div>
+      <div id="body"></div>
+      <footer>
+        <div class="row">
+          <select id="lang" aria-label="Giọng đọc">
+            <option value="en-US">Anh – Mỹ</option>
+            <option value="en-GB">Anh – Anh</option>
+          </select>
+          Bấm từng từ trên thẻ để nghe và tra nghĩa. Giọng đọc tùy thiết bị.
+        </div>
+        <p id="msg" role="status"></p>
+        Ghi chú lấy từ tài liệu và đã được chỉnh theo ngữ cảnh. “Ôn thêm” là gợi
+        ý diễn đạt gần nghĩa khi luyện TOEIC. Không phải mọi cụm đều thay thế
+        được cho nhau trong câu khác. Tiến độ lưu trên trình duyệt này.
+      </footer>
+    </main>
+
+    <script src="data.js"></script>
+    <script src="notes.js"></script>
+    <script src="lexicon.js"></script>
+    <script src="lookup.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
