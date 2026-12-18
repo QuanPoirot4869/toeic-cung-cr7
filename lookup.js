@@ -100,6 +100,8 @@ function lookup(btn) {
     k = term.toLowerCase(),
     phrase = data[deck[pos]][1];
   let info = senses[phrase]?.[k] || lexicon[k];
+  const wordCard = data[deck[pos]][5];
+  if (wordCard) info = lexicon[k] || info;
   if (term === "A" || term === "B")
     info = "Ký hiệu cho một đối tượng trong mẫu câu";
   if (term === "May") info = "tháng Năm";
@@ -120,6 +122,7 @@ function lookup(btn) {
   box.innerHTML =
     '<div class="row spread"><strong lang="en">' +
     term +
+    (wordCard ? ' <span class="quiet">· ' + wordCard + "</span>" : "") +
     (k === "intervals"
       ? ' <span class="quiet">· số nhiều của interval</span>'
       : "") +

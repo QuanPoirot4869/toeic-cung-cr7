@@ -283,7 +283,13 @@ function render() {
             ')"><span class=quiet>' +
             source(data[i][0]) +
             "</span>" +
-            data[i][1] +
+            (data[i][5]
+              ? "<b>" +
+                data[i][1] +
+                "</b><small class=pos>" +
+                data[i][5] +
+                "</small>"
+              : data[i][1]) +
             "<span>" +
             data[i][2] +
             "</span>›</button>",
@@ -319,6 +325,7 @@ function render() {
           ? "Cần ôn lại"
           : "Đọc và nhớ nghĩa") +
     "</small><h2 lang=en>" +
+    (d[5] ? "<span class=pos-card>" + d[5] + "</span> " : "") +
     d[1]
       .split(" ")
       .map(
